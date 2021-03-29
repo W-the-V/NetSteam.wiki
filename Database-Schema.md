@@ -1,1 +1,1 @@
-Database Schema
+![Schema Outline](https://github.com/W-the-V/NetSteam/blob/main/images/soloSchema.png)
