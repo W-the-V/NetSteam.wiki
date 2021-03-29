@@ -1,4 +1,4 @@
-##Welcome to the NetStream clone wiki!
+## Welcome to the NetStream clone wiki!
 
 NetStream is a Video Hub for Video Game Trailers.
 
