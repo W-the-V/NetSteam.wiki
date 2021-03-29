@@ -12,4 +12,4 @@ Home: /home
 
 Genre: /home/{genre}
 
-Videos: /home/{videoId}
+Search: /home/search
