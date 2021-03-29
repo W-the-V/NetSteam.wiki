@@ -1,6 +1,6 @@
-## Welcome to the NetStream clone wiki!
+## Welcome to the NetSteam clone wiki!
 
-NetStream is a Video Hub for Video Game Trailers.
+NetSteam is a Video Hub for Video Game Trailers.
 
 ## [Database Schema](./Database-Schema)
 PostgreSQL database layout
