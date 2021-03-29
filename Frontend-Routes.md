@@ -1,6 +1,6 @@
 ## Frontend Routes
 
-Login / Signup / Demo handled using modals
+Login / Signup / Demo / individual video pages handled using modals
 
 Splash: /
 
