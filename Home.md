@@ -1,12 +1,12 @@
-Welcome to the NetStream clone wiki!
+##Welcome to the NetStream clone wiki!
 
 NetStream is a Video Hub for Video Game Trailers.
-
-## [MVP Feature List](./MVP-Feature-List)
-List of features needed for the minimum viable product (MVP).
 
 ## [Database Schema](./Database-Schema)
 PostgreSQL database layout
 
-## [User Stories](./Frontend-Routes)
+## [Frontend Routes](./Frontend-Routes)
 Front end Routes
+
+## [MVP Feature List](./MVP-Feature-List)
+List of features needed for the minimum viable product (MVP).
