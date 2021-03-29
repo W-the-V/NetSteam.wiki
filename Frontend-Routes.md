@@ -1,5 +1,7 @@
 ## Frontend Routes
 
+Login / Signup / Demo handled using modals
+
 Splash: /
 
 Home: /home
